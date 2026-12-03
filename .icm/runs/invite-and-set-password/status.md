@@ -1,5 +1,5 @@
 # Status invite-and-set-password
 
-- phase: build
+- phase: release
 - blocked: no
 - updated: 2026-12-03
