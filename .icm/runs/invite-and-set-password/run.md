@@ -5,5 +5,5 @@
 - link: `.icm/intake/triage/invite-and-set-password.md`
 - branch: claude/login-and-invite-cca57b
 - lane: spine
-- pr: pending
+- pr: #12
 - started: 2026-12-03
